@@ -15,9 +15,9 @@
   </style>
   <rect x="0.5" y="0.5" width="859" height="293" rx="6" class="card"/>
   <text x="22" y="36" class="title">Volumen de código</text>
-  <text x="22" y="73" class="lang">TypeScript</text><rect x="118" y="65" width="200" height="9" rx="4.5" class="track"/><rect x="118" y="65" width="200" height="9" rx="4.5" fill="#3178c6"/><text x="328" y="73" class="value">57.7%</text>
-  <text x="22" y="99" class="lang">JavaScript</text><rect x="118" y="91" width="200" height="9" rx="4.5" class="track"/><rect x="118" y="91" width="61" height="9" rx="4.5" fill="#f1e05a"/><text x="328" y="99" class="value">17.6%</text>
-  <text x="22" y="125" class="lang">C#</text><rect x="118" y="117" width="200" height="9" rx="4.5" class="track"/><rect x="118" y="117" width="31" height="9" rx="4.5" fill="#178600"/><text x="328" y="125" class="value">8.9%</text>
+  <text x="22" y="73" class="lang">TypeScript</text><rect x="118" y="65" width="200" height="9" rx="4.5" class="track"/><rect x="118" y="65" width="200" height="9" rx="4.5" fill="#3178c6"/><text x="328" y="73" class="value">58.1%</text>
+  <text x="22" y="99" class="lang">JavaScript</text><rect x="118" y="91" width="200" height="9" rx="4.5" class="track"/><rect x="118" y="91" width="60" height="9" rx="4.5" fill="#f1e05a"/><text x="328" y="99" class="value">17.4%</text>
+  <text x="22" y="125" class="lang">C#</text><rect x="118" y="117" width="200" height="9" rx="4.5" class="track"/><rect x="118" y="117" width="30" height="9" rx="4.5" fill="#178600"/><text x="328" y="125" class="value">8.8%</text>
   <text x="22" y="151" class="lang">HTML</text><rect x="118" y="143" width="200" height="9" rx="4.5" class="track"/><rect x="118" y="143" width="16" height="9" rx="4.5" fill="#e34c26"/><text x="328" y="151" class="value">4.7%</text>
   <text x="22" y="177" class="lang">CSS</text><rect x="118" y="169" width="200" height="9" rx="4.5" class="track"/><rect x="118" y="169" width="12" height="9" rx="4.5" fill="#663399"/><text x="328" y="177" class="value">3.5%</text>
   <text x="22" y="203" class="lang">Python</text><rect x="118" y="195" width="200" height="9" rx="4.5" class="track"/><rect x="118" y="195" width="8" height="9" rx="4.5" fill="#3572a5"/><text x="328" y="203" class="value">2.2%</text>
